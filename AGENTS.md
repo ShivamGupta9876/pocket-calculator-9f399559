@@ -29,6 +29,8 @@ use the editor.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
 
+Keep calculator arithmetic in the pure `src/lib/calculator.ts` evaluator so calculations remain independently testable.
+
 ## Linting
 
 The `lint` script runs ESLint, then Oxlint with the strict rule set in
